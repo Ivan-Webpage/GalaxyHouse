@@ -104,6 +104,13 @@
       "endTime": "22:30",
       "label": "全場包場",
       "sourceEventId": "196"
+    },
+    {
+      "date": "2026-12-20",
+      "startTime": "18:00",
+      "endTime": "22:00",
+      "label": "VIP包廂",
+      "sourceEventId": "198"
     }
   ],
   "Tianmu": []
