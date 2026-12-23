@@ -111,6 +111,13 @@
       "endTime": "22:00",
       "label": "VIP包廂",
       "sourceEventId": "200"
+    },
+    {
+      "date": "2026-04-11",
+      "startTime": "18:00",
+      "endTime": "23:00",
+      "label": "VIP包廂",
+      "sourceEventId": "114"
     }
   ],
   "Tianmu": []
