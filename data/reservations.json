@@ -125,6 +125,13 @@
       "endTime": "23:00",
       "label": "雪茄音樂會",
       "sourceEventId": "111"
+    },
+    {
+      "date": "2026-07-31",
+      "startTime": "18:00",
+      "endTime": "22:00",
+      "label": "VIP包廂",
+      "sourceEventId": "158"
     }
   ],
   "Tianmu": []
