@@ -118,6 +118,13 @@
       "endTime": "23:00",
       "label": "VIP包廂",
       "sourceEventId": "114"
+    },
+    {
+      "date": "2026-04-24",
+      "startTime": "20:00",
+      "endTime": "23:00",
+      "label": "雪茄音樂會",
+      "sourceEventId": "111"
     }
   ],
   "Tianmu": []
