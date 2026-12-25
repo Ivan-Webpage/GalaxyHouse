@@ -144,6 +144,11 @@ export class BranchShopComponent implements OnInit, OnDestroy {
       const ReservationCalendarComponent = (m as any).ReservationCalendarComponent;
       if (!ReservationCalendarComponent) return;
       this.reservationComponentRef = this.reservationHost.createComponent(ReservationCalendarComponent as any);
+      // 各店固定公休日不同，由 branch-shops.json 的 closedWeekdays 指定；沒填就用月曆元件的預設值（週一）
+      const closedWeekdays = this.branchData?.shop?.closedWeekdays;
+      if (closedWeekdays) {
+        this.reservationComponentRef.setInput('closedWeekdays', closedWeekdays);
+      }
       this.reservationComponentRef.setInput('reservations', this.reservations);
       this.reservationCalendarLoaded = true;
       this.cdr.detectChanges();

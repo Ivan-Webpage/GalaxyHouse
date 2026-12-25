@@ -15,7 +15,7 @@ import { ReservationBlock } from '../../../lib/interface/content';
 })
 export class ReservationCalendarComponent implements OnChanges, OnDestroy {
   @Input() reservations: ReservationBlock[] = [];
-  /** 每週固定公休的星期幾，0=週日、1=週一...6=週六，預設週一（松山店、天母店目前都是週一公休） */
+  /** 每週固定公休的星期幾，0=週日、1=週一...6=週六，預設週一（天母店）；松山店為週日，設定在 branch-shops.json */
   @Input() closedWeekdays: number[] = [1];
   @ViewChild(FullCalendarComponent) calendarComponent!: FullCalendarComponent;
   isBrowser = false;

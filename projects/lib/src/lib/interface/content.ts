@@ -40,6 +40,8 @@ export interface BranchShop {
   phone: string;
   location: string;
   openTime: string;
+  /** 每週固定公休的星期幾，0=週日...6=週六；沒填則用月曆預設（週一） */
+  closedWeekdays?: number[];
   consumptionPattern: string;
   googleMapUrl: string;
   bookingUrl: string;
