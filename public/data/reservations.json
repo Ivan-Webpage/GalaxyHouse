@@ -132,6 +132,13 @@
       "endTime": "22:00",
       "label": "VIP包廂",
       "sourceEventId": "158"
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "16:30",
+      "endTime": "21:00",
+      "label": "銀河周年慶",
+      "sourceEventId": "178"
     }
   ],
   "Tianmu": []
