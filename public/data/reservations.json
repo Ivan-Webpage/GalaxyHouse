@@ -139,6 +139,13 @@
       "endTime": "21:00",
       "label": "銀河周年慶",
       "sourceEventId": "178"
+    },
+    {
+      "date": "2027-01-21",
+      "startTime": "18:00",
+      "endTime": "22:00",
+      "label": "VIP包廂",
+      "sourceEventId": "202"
     }
   ],
   "Tianmu": []
