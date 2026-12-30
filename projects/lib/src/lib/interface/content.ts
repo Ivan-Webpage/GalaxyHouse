@@ -54,7 +54,8 @@ export interface BranchMenu {
   title: string;
   image: string;
   unitLabel?: string;
-  subMenu: { subTitle: string; price: number; priceAlt?: number }[];
+  /** note：顯示在該品項下方的小字說明，例如套餐內容 */
+  subMenu: { subTitle: string; price: number; priceAlt?: number; note?: string }[];
 }
 
 export interface BranchData {

@@ -98,6 +98,11 @@
                     <p class="price">$ {{subMenu.price}}</p>
                     }
                 </div>
+                @if (subMenu.note) {
+                <div class="row" style="padding: 0 20px 10px 20px;">
+                    <p class="menu-note">{{subMenu.note}}</p>
+                </div>
+                }
                 }
             </div>
         </div>
