@@ -55,7 +55,8 @@ export class NavbarComponent implements OnInit, OnDestroy {
 
   ngOnInit(): void {
     if (this.isBrowser) {
-      this.updateDeviceType(window.innerWidth);
+      // 等 hydration 完成再依寬度收合；太早改狀態，prerender 的選單會殘留在手機畫面上
+      setTimeout(() => this.updateDeviceType(window.innerWidth));
 
       this.router.events.pipe(
         filter(event => event instanceof NavigationEnd),

@@ -7,6 +7,7 @@ import { NewsComponent } from './news/news.component';
 import { ArticleComponent } from './article/article.component';
 import { BuffetComponent } from './buffet/buffet.component';
 import { CateringComponent } from './catering/catering.component';
+import { AlbumComponent } from './album/album.component';
 import { AnniversaryComponent } from './anniversary/anniversary.component';
 
 export const routes: Routes = [
@@ -31,6 +32,9 @@ export const routes: Routes = [
     },{
         path: 'catering',
         component: CateringComponent
+    },{
+        path: 'album/:id',
+        component: AlbumComponent
     },{
         path: 'article/:id',
         component: ArticleComponent

@@ -1,0 +1,25 @@
+<div class="album" [style.background-color]="backgroundColor">
+    @for (item of items; track item.image) {
+    <button type="button" class="tile" (click)="open($index)" [attr.aria-label]="(item.video ? '播放影片：' : '放大照片：') + item.title">
+        <img [src]="item.image" [alt]="'Galaxy House 銀河會所 ' + item.title" [attr.width]="item.width" [attr.height]="item.height" loading="lazy">
+        @if (item.video) {
+        <span class="play" aria-hidden="true"></span>
+        }
+        <span class="caption">{{ item.title }}</span>
+    </button>
+    }
+</div>
+
+<dialog #viewer class="viewer" (close)="onClosed()" (click)="onBackdrop($event)" (keydown.arrowLeft)="move(-1)" (keydown.arrowRight)="move(1)" aria-label="作品瀏覽">
+    @if (current; as item) {
+    @if (item.video) {
+    <video [src]="item.video" [poster]="item.image" [muted]="true" autoplay loop playsinline controls></video>
+    } @else {
+    <img [src]="item.image" [alt]="'Galaxy House 銀河會所 ' + item.title">
+    }
+    <p>{{ item.title }}　{{ index + 1 }} / {{ items.length }}</p>
+    <button type="button" class="nav prev" (click)="move(-1)" aria-label="上一個">&#10094;</button>
+    <button type="button" class="nav next" (click)="move(1)" aria-label="下一個">&#10095;</button>
+    <button type="button" class="nav close" (click)="viewer.close()" aria-label="關閉">&#10005;</button>
+    }
+</dialog>

@@ -1,4 +1,5 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
+import { albums } from './album/albums';
 import { routesIDsBranchShop, routesIDsNewType } from './routes-ids';
 import articles from '../../public/data/articles.json';
 
@@ -32,6 +33,12 @@ export const serverRoutes: ServerRoute[] = [
       return (articles as Array<{ id: number; state: number }>)
         .filter((a) => a.state > 0)
         .map((a) => ({ id: String(a.id) }));
+    },
+  }, {
+    path: 'album/:id',
+    renderMode: RenderMode.Prerender,
+    async getPrerenderParams() {
+      return Object.keys(albums).map((id) => ({ id }));
     },
   }, {
     path: '**',

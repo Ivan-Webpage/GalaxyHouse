@@ -1,0 +1,123 @@
+.album {
+    columns: 3;
+    column-gap: 10px;
+    padding: 10px;
+}
+
+.tile {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 0;
+    border: 0;
+    background: #111;
+    cursor: pointer;
+    overflow: hidden;
+    break-inside: avoid;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgb(239, 208, 127);
+        outline-offset: -3px;
+    }
+}
+
+.caption {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 30px 12px 10px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .75));
+    color: #fff;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    text-align: left;
+}
+
+.play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 60px;
+    height: 60px;
+    transform: translate(-50%, -50%);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .5);
+
+    &::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 54%;
+        transform: translate(-50%, -50%);
+        border-style: solid;
+        border-width: 11px 0 11px 18px;
+        border-color: transparent transparent transparent #fff;
+    }
+}
+
+.viewer {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    border: 0;
+    background: rgba(0, 0, 0, .92);
+    color: #fff;
+
+    &[open] {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    img,
+    video {
+        max-width: 100%;
+        max-height: calc(100% - 120px);
+        object-fit: contain;
+    }
+
+    p {
+        margin: 12px 0 0;
+        letter-spacing: 1.5px;
+    }
+}
+
+.nav {
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .55);
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.prev,
+.next {
+    top: calc(50% - 22px);
+}
+
+.prev { left: 8px; }
+.next { right: 8px; }
+.close { top: 8px; right: 8px; }
+
+@media (max-width: 1023px) {
+    .album { columns: 2; }
+}
+
+@media (max-width: 499px) {
+    .album { columns: 1; }
+}

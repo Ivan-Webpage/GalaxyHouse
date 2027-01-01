@@ -28,9 +28,11 @@ export * from './lib/component/slideshow/slideshow.component'
 export * from './lib/component/calendar/calendar.component'
 export * from './lib/component/reservation-calendar/reservation-calendar.component'
 export * from './lib/component/loading/loading.component'
+export * from './lib/component/media-album/media-album.component'
 
 // Interface
 export * from './lib/interface/images'
+export * from './lib/interface/album'
 export * from './lib/interface/article'
 export * from './lib/interface/content'
 
