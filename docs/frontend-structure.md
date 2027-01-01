@@ -65,7 +65,7 @@ Angular workspace 有兩個 project（見 `angular.json`）：`galaxyhouseWeb`�
   - 動畫只做緩慢的明暗閃爍。系統設定為減少動態時不閃，列印時隱藏。
 - **整體色調**：比全站其他頁面更暖，使用暖褐底色加淡金色邊框。
 - **AI 生成圖片**：北投場地圖是使用者用 Gemini 修復畫質的版本，三人樂團照（貝拉、王奕凡、JAYWU）是合成圖。之後若要替換這兩張圖，記得它們不是原始照片。
-- **導覽列入口**：導覽列「週年慶」目前在 [app.component.ts](../src/app/app.component.ts) 裡是開啟的（2026-12-30 確認），路由與 sitemap 也都在（[scripts/site-routes.js](../scripts/site-routes.js)）。活動結束後要不要移除整頁，由使用者決定。
+- **導覽列入口**：導覽列「週年慶」目前在 [app.component.ts](../src/app/app.component.ts) 裡已移除（活動已於 2026-12-05 結束，使用者 2027-01-02 要求拿掉，不要再加回去）。頁面、路由與 sitemap 都還在（[scripts/site-routes.js](../scripts/site-routes.js)），要不要移除整頁，由使用者決定。
 - **樣式大小上限**：這個頁面的 SCSS 很大，所以 [angular.json](../angular.json) 的 `anyComponentStyle` 錯誤上限已從 8kB 調到 20kB。這是全專案共用的設定。
 
 ## `projects/lib` — 共用套件（import 時寫 `from 'lib'`）
