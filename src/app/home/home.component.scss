@@ -385,3 +385,48 @@
         height: 250px !important;
     }
 }
+
+/* ====== 選擇分店：三間分店並排（手機也維持三欄，改用直式卡片） ====== */
+.shop-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px 20px 100px 20px;
+    box-sizing: border-box;
+}
+
+.shop-card {
+    position: relative;
+    aspect-ratio: 1;
+    overflow: hidden;
+}
+
+.shop-card .imgshow {
+    display: block;
+    height: 100%;
+    object-fit: cover;
+}
+
+.shop-card .shop {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .shop-list {
+        gap: 8px;
+        padding: 10px 10px 60px 10px;
+    }
+
+    .shop-card {
+        aspect-ratio: 1 / 2;
+    }
+
+    .shop-card .highlineButton {
+        padding: 8px 10px;
+        white-space: nowrap;
+    }
+
+    .shop-card .soialButton {
+        padding: 5px;
+    }
+}
