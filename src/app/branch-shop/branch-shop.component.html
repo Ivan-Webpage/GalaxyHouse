@@ -1,6 +1,6 @@
 @if(!loading && branchData){
 <lib-triangle-slideshow [showIntroduce]="true" [showArrow]="false" [introduceTitle]="branchData.shop.title"
-    [introduceContent]="'#私人會所 #私密空間 #商業空間'" [logoSize]=50 [height]="'60vh'" [filterColer]="'rgba(27,27,27,0.5)'"
+    [introduceContent]="heroTags" [logoSize]=50 [height]="'60vh'" [filterColer]="'rgba(27,27,27,0.5)'"
     [ballColor]="'rgba(239, 208, 127)'" [geometryColor]="'rgba(255, 255, 255)'"
     [slides]="slides"></lib-triangle-slideshow>
 
@@ -27,13 +27,18 @@
                         class="text-yellow"></fa-icon></a>
                 }
             </div>
+            @if (branchData.shop.notice) {
+            <p class="shop-notice content">{{branchData.shop.notice}}</p>
+            }
             <div class="row">
+                @if (branchData.shop.phone) {
                 <div class="col-3">
                     <h3>電話：</h3>
                 </div>
                 <div class="col-9">
                     <p class="text-white content">{{branchData.shop.phone}}</p>
                 </div>
+                }
                 <div class="col-3">
                     <h3>地址：</h3>
                 </div>
@@ -53,10 +58,12 @@
                     <p class="text-white content">{{branchData.shop.consumptionPattern}}</p>
                 </div>
             </div>
+            @if (branchData.shop.bookingUrl) {
             <div class="row">
                 <a [href]="branchData.shop.bookingUrl" libAnimationInto
                     class="highlineButton back-yellow-ten text-black">馬上訂位</a>
             </div>
+            }
         </div>
         <div class="col-7" style="height: 400px; overflow: hidden; position: relative;">
             <iframe [src]="branchData.shop.googleMapUrl" width="100%" height="100%" style="border:0;" loading="lazy"
@@ -127,6 +134,7 @@
     </div>
 </div>
 
+@if (lineReservationUrl || branchData.shop.bookingUrl) {
 <div class="container back-black-ten">
     <div class="row title-box">
         <h1 class="text-yellow title">訂位資訊</h1>
@@ -141,6 +149,7 @@
         <ng-container #reservationHost></ng-container>
     </div>
 </div>
+}
 
 <lib-floating-block [imageData]="branchData.gallery" [backgroundColer]="'rgb(140, 79, 40)'"></lib-floating-block>
 }

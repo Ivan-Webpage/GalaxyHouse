@@ -45,7 +45,7 @@ Angular workspace 有兩個 project（見 `angular.json`）：`galaxyhouseWeb`�
 月曆元件（[reservation-calendar.component.ts](../projects/lib/src/lib/component/reservation-calendar/reservation-calendar.component.ts)）用專案既有的 FullCalendar：
 
 - **資料來源**：`ContentService.getReservations(分店英文名)`，讀 `public/data/reservations.json`。格式與同步方式見 [content-editing.md](content-editing.md) 的「方法三」。
-- **每週固定公休**：`@Input() closedWeekdays`，預設是 `[1]`（每週一顯示灰色「公休」）。兩間分店目前都是週一公休；若之後某分店公休日不同，個別傳入覆蓋。
+- **每週固定公休**：`@Input() closedWeekdays`，預設是 `[1]`（每週一顯示灰色「公休」）。各店公休日由 `branch-shops.json` 的 `closedWeekdays` 指定，由 `branch-shop.component.ts` 傳入；松山店是週日，天母店沒填、沿用預設的週一。
 - **臨時公休**：資料裡 `label` 剛好是「公休」的那筆，會套用跟每週公休一樣的灰色樣式，例如連假或店休。
 - **一般時段**：顯示成 `HH:mm~HH:mm <label>`，沒有 `label` 時顯示「已預訂」。
 - **看完整文字**：格子太窄會截字，所以滑鼠移過去時用原生 `title` 顯示完整文字；點擊時另外跳出自訂懸浮框，點其他地方關閉，這是給手機用的。
@@ -65,7 +65,7 @@ Angular workspace 有兩個 project（見 `angular.json`）：`galaxyhouseWeb`�
   - 動畫只做緩慢的明暗閃爍。系統設定為減少動態時不閃，列印時隱藏。
 - **整體色調**：比全站其他頁面更暖，使用暖褐底色加淡金色邊框。
 - **AI 生成圖片**：北投場地圖是使用者用 Gemini 修復畫質的版本，三人樂團照（貝拉、王奕凡、JAYWU）是合成圖。之後若要替換這兩張圖，記得它們不是原始照片。
-- **導覽列入口**：導覽列「週年慶」目前在 [app.component.ts](../src/app/app.component.ts) 裡被註解掉，頁面還在，路由與 sitemap 也都還在（[scripts/site-routes.js](../scripts/site-routes.js)）。活動結束後要不要移除整頁，由使用者決定。
+- **導覽列入口**：導覽列「週年慶」目前在 [app.component.ts](../src/app/app.component.ts) 裡是開啟的（2026-12-30 確認），路由與 sitemap 也都在（[scripts/site-routes.js](../scripts/site-routes.js)）。活動結束後要不要移除整頁，由使用者決定。
 - **樣式大小上限**：這個頁面的 SCSS 很大，所以 [angular.json](../angular.json) 的 `anyComponentStyle` 錯誤上限已從 8kB 調到 20kB。這是全專案共用的設定。
 
 ## `projects/lib` — 共用套件（import 時寫 `from 'lib'`）

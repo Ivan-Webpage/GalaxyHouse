@@ -1,6 +1,6 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
 import { albums } from './album/albums';
-import { routesIDsBranchShop, routesIDsNewType } from './routes-ids';
+import { routesIDsBranchShop, routesIDsNewsScope, routesIDsNewType } from './routes-ids';
 import articles from '../../public/data/articles.json';
 
 export const serverRoutes: ServerRoute[] = [
@@ -17,10 +17,9 @@ export const serverRoutes: ServerRoute[] = [
     async getPrerenderParams() {
       const params: Array<{ newType: string; branchShop: string }> = [];
 
-      routesIDsBranchShop.push('galaxyhouse')
       // 產生所有組合
       for (const type of routesIDsNewType) {
-        for (const shop of routesIDsBranchShop) {
+        for (const shop of routesIDsNewsScope) {
           params.push({ newType: type, branchShop: shop });
         }
       }

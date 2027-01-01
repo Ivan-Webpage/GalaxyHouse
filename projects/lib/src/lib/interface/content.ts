@@ -37,6 +37,7 @@ export interface BranchShop {
   title: string;
   englishName: string;
   images_list: string[];
+  /** 空字串＝沒有電話，分店頁不顯示該列 */
   phone: string;
   location: string;
   openTime: string;
@@ -44,7 +45,10 @@ export interface BranchShop {
   closedWeekdays?: number[];
   consumptionPattern: string;
   googleMapUrl: string;
+  /** 空字串＝不顯示「馬上訂位」 */
   bookingUrl: string;
+  /** 顯示在分店頁詳細資訊上方的公告，例如試營運 */
+  notice?: string;
   instagramID?: string;
   facebookID?: string;
   lineID?: string;

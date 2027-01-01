@@ -54,8 +54,11 @@ npm run publish         # commit+push 原始碼到 main，build，並把靜態�
 - [docs/refactor-plan.md](docs/refactor-plan.md) — 移除後端的重構記錄（已完成，含詳細遷移過程與已知取捨）
 - [docs/content-editing.md](docs/content-editing.md) — 日常新增活動和文章、財務系統自動同步（文章與訂位月曆 `reservations.json`）、LINE@ 連結格式、發佈網站的操作說明
 
+- `docs/internal-notes.local.md` — 只存在本機、不進 git 的內部筆記（Google 相簿目錄與待確認事項）；換電腦要自行複製
+
 ## 給 AI agent 的協作提醒
 
+- **這個 repo 是公開的**：客戶姓名、內部連結、股東資訊等不可寫進會被 commit 的檔案，內部筆記一律放 `*.local.md`（已 gitignore）。
 - **一律用繁體中文回覆使用者**，即使先前對話是用其他語言進行的也一樣。
 - 後端已經移除，**不要**假設或建議呼叫 Django/Zeabur API；所有資料都在 `public/data/*.json`，透過 `ContentService` 讀取。
 - 內文含大量繁體中文字串（頁面文案、SEO meta），修改時保留原文風格，不要翻譯或改寫非必要文字。

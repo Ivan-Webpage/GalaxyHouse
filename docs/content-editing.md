@@ -64,7 +64,7 @@ npm run article:add
 
 - **只放公開資訊**：只放日期、時段和顯示文字，不放客戶姓名、金額、備註。
 - **`label`**：月曆上顯示的文字。值是「公休」時會顯示成灰色公休樣式，例如 `sourceEventId` 為 `closure-…` 的店休日。
-- **每週一公休**：這是前端元件的預設值，不需要寫進 JSON。
+- **每週固定公休**：不需要寫進 `reservations.json`。各店公休日由 `branch-shops.json` 的 `closedWeekdays` 指定（0=週日…6=週六），松山店是週日；沒填就用月曆元件預設的週一，天母店沿用這個預設。
 - **不要手動清空或覆蓋**：這份檔案由機器人維護。以前曾經在本機清除測試資料時，rebase 撞到機器人剛同步進來的真實資料（id=176），最後是保留真實資料、只刪除測試資料。
 
 ## LINE@ 連結格式
@@ -88,6 +88,13 @@ npm run publish
 
 發佈後幾分鐘內，[thegalaxyhouse.com](https://thegalaxyhouse.com) 就會更新成最新內容。
 
+### 雙擊發佈（`publish.bat`）
+
+專案根目錄的 `publish.bat` 可以直接雙擊，流程是：`git pull --rebase --autostash` → 列出未 commit 的變更並詢問 commit 訊息（按 Enter 用預設訊息）→ 執行跟 `npm run publish` 相同的流程。不論成功或失敗，視窗都會停住等按鍵。
+
+- **bat 只能放純 ASCII，換行必須是 CRLF**。第一版在 bat 裡寫中文又用 LF 換行，cmd 讀到一半就出錯關閉，看起來像「閃一下就沒了」，實際上完全沒有發佈。中文提示與流程都放在 [scripts/publish-interactive.js](../scripts/publish-interactive.js)，要改流程請改這支。
+- **發佈前先看列出的變更**：`scripts/publish.js` 會 `git add -A`，所有未追蹤的檔案都會一起進到公開的 repo 與網站。曾經有一個 36MB 的素材壓縮檔 `public/images/uploads/treads.zip` 差點這樣被推上去（該檔沒有進 git，現在也已不在資料夾裡）。素材壓縮檔不要放在專案資料夾內。
+
 ## 什麼時候要重新發佈
 
 - 新增或修改文章、活動之後。透過財務系統觸發的文章與訂位月曆同步不用管，workflow 會自動發佈。
@@ -97,6 +104,8 @@ npm run publish
 只要有改到 `public/` 或 `src/` 底下的任何內容，跑一次 `npm run publish` 就會把新版本部署上去。
 
 ### 新增菜單分類（例如酒水）的做法
+
+分店欄位留空會隱藏對應區塊：`phone` 隱藏電話、`bookingUrl` 隱藏「馬上訂位」，`lineID` 與 `bookingUrl` 都沒有時隱藏整個「訂位資訊」；`notice` 是詳細資訊上方的公告（北投店試營運用）。北投店結束試營運時，記得一併更新 `notice`、`openTime`、首頁的「試營運中」，以及分店頁元件裡的標籤與 SEO 說明。
 
 `public/data/branch-shops.json` 裡每張菜單卡片是一個 `menuType` 分組（品名/價格/圖片）。沒有互動式工具，直接手動編輯 JSON，流程可參考酒水菜單那次的做法：
 

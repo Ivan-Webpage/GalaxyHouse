@@ -37,6 +37,10 @@ export class AppComponent {
           "title": "松山店",
           "link": "/branchShop/Songshan",
           "hero": "images/松山店場景/松山店門口.jpg"
+        }, {
+          "title": "北投店",
+          "link": "/branchShop/Beitou",
+          "hero": "images/album/beitou/cover-v1.jpg"
         }]
       }
     ]
@@ -103,7 +107,7 @@ export class AppComponent {
         }, {
           "title": "外燴",
           "link": "/catering",
-          "hero": "images/外燴/外燴.jpg"
+          "hero": "images/album/catering/dessert-table-v1.jpg"
         }]
       }
     ]

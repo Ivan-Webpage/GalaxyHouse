@@ -6,9 +6,9 @@ const fs = require('fs');
 
 const SITE_ORIGIN = 'https://thegalaxyhouse.com';
 
-const BRANCH_SHOPS = ['Songshan', 'Tianmu'];
+const BRANCH_SHOPS = ['Songshan', 'Tianmu', 'Beitou'];
 const NEWS_TYPES = ['announcement', 'newActivity', 'eventHighlights'];
-const NEWS_SCOPES = ['galaxyhouse', ...BRANCH_SHOPS];
+const NEWS_SCOPES = ['galaxyhouse', 'Songshan', 'Tianmu']; // 北投店目前沒有專屬消息頁
 
 const STATIC_PATHS = ['/home', '/about_us', '/apply', '/banquet', '/catering', '/album/catering', '/album/venue-all', '/album/venue-1f', '/album/venue-b1', '/album/venue-table', '/album/venue-meal', '/album/cigar-room', '/anniversary'];
 

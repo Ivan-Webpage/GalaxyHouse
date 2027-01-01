@@ -24,7 +24,7 @@
 Angular workspace 啟用了 SSR + build-time prerender（`app.config.server.ts`、`app.routes.server.ts`），這不是拿來跑一個常駐的 Node 伺服器，而是在 `ng build` 的時候，把大部分路由實際渲染成純 HTML 檔案：
 
 - `home`、`apply`、`about_us`、`banquet`、`catering` — 固定路由，直接 prerender
-- `branchShop/:id` — 依 [src/app/routes-ids.ts](../src/app/routes-ids.ts) 裡列出的分店英文名（Songshan、Tianmu）各自 prerender 一份
+- `branchShop/:id` — 依 [src/app/routes-ids.ts](../src/app/routes-ids.ts) 裡列出的分店英文名（Songshan、Tianmu、Beitou）各自 prerender 一份
 - `news/:newType/:branchShop` — 依消息分類 × 分店（含不分店的 `galaxyhouse`）的所有組合各自 prerender
 - `article/:id` — 依 `public/data/articles.json` 裡 `state > 0` 的文章 id 動態列出清單，逐篇 prerender（見 [src/app/app.routes.server.ts](../src/app/app.routes.server.ts)）
 

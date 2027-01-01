@@ -57,6 +57,8 @@ export class BranchShopComponent implements OnInit, OnDestroy {
     { image: 'images/16比9/歐式古典雪茄空間16_9.jpg', title: '歐式古典雪茄空間', description: 'Galaxy House 銀河會所 歐式古典雪茄空間，典雅高端私密會所' }
   ];
 
+  heroTags = '#私人會所 #私密空間 #商業空間';
+
   constructor(
     private route: ActivatedRoute,
     private router: Router,
@@ -87,6 +89,17 @@ export class BranchShopComponent implements OnInit, OnDestroy {
         "雪茄交流會 餐酒 火鍋 商務會所",
         "Galaxy House 銀河會所 天母店，坐落於台北天母，擁有空中花園、私人包廂與高端餐飲酒水。適合商務聚會、私人派對與尊榮社交體驗。",
         "https://meee.com.tw/hcoGiC8.jpg"
+      );
+    } else if (shopId === "Beitou") {
+      this.heroTags = '#戶外空間 #咖啡茶飲 #試營運';
+      this.slides = ['cover', 'deck', 'lawn'].map((name) => ({
+        image: `images/album/beitou/${name}-v1.jpg`, title: '北投店戶外區', description: 'Galaxy House 銀河會所 北投店戶外區'
+      }));
+      this.meta.set(
+        "北投店",
+        "北投戶外咖啡 飲品 戶外空間 試營運",
+        "Galaxy House 銀河會所 北投店試營運中，位於台北市北投區承德路七段，提供戶外座位與咖啡、茶飲。營業時間為星期日 15:00~22:00。",
+        "https://thegalaxyhouse.com/images/album/beitou/cover-v1.jpg"
       );
     }
 
