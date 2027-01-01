@@ -900,5 +900,129 @@
         "image": "images/uploads/branch-gallery/歐式古典雪茄空間.jpg"
       }
     ]
+  },
+  "Beitou": {
+    "shop": {
+      "id": 3,
+      "title": "北投店",
+      "englishName": "Beitou",
+      "images_list": [
+        "images/album/beitou/cover-v1.jpg"
+      ],
+      "phone": "",
+      "location": "臺北市北投區八仙里承德路七段401巷989弄90號",
+      "openTime": "星期日15:00~22:00",
+      "closedWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "consumptionPattern": "一杯飲料",
+      "googleMapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3612.627958509082!2d121.48321299999998!3d25.1144523!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442af64cdbc9c83%3A0xc7ce254d81dc3ab8!2z5rW35qiC5rKz6YKK5ZKW5ZWh5buz!5e0!3m2!1szh-TW!2stw!4v1798818902999!5m2!1szh-TW!2stw",
+      "bookingUrl": "",
+      "notice": "目前北投店試營運，招募工作夥伴，未來逐步開放五、六營業"
+    },
+    "menus": [
+      {
+        "title": "茶",
+        "image": "images/uploads/menu-types/1746868944131_1.jpg",
+        "subMenu": [
+          {
+            "subTitle": "綠茶",
+            "price": 140
+          },
+          {
+            "subTitle": "古早紅茶",
+            "price": 150
+          }
+        ]
+      },
+      {
+        "title": "咖啡",
+        "image": "images/uploads/menu-types/1746868944166_1.jpg",
+        "subMenu": [
+          {
+            "subTitle": "黑咖啡",
+            "price": 150
+          }
+        ]
+      },
+      {
+        "title": "氣泡飲",
+        "image": "images/uploads/menu-types/1746868944079_1.jpg",
+        "subMenu": [
+          {
+            "subTitle": "可樂",
+            "price": 140
+          },
+          {
+            "subTitle": "雪碧",
+            "price": 140
+          },
+          {
+            "subTitle": "通寧水",
+            "price": 150
+          },
+          {
+            "subTitle": "氣泡水",
+            "price": 130
+          }
+        ]
+      },
+      {
+        "title": "啤酒",
+        "image": "images/album/beitou/cover-v1.jpg",
+        "subMenu": [
+          {
+            "subTitle": "海尼根",
+            "price": 150
+          },
+          {
+            "subTitle": "百威",
+            "price": 150
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "title": "北投店外觀",
+        "description": "Galaxy House 銀河會所 北投店 戶外區全景",
+        "image": "images/album/beitou/cover-v1.jpg"
+      },
+      {
+        "title": "北投店戶外座位",
+        "description": "Galaxy House 銀河會所 北投店 戶外座位與火爐",
+        "image": "images/album/beitou/fire-v1.jpg"
+      },
+      {
+        "title": "北投店木棧平台",
+        "description": "Galaxy House 銀河會所 北投店 木棧平台座位",
+        "image": "images/album/beitou/deck-v1.jpg"
+      },
+      {
+        "title": "北投店草地座位",
+        "description": "Galaxy House 銀河會所 北投店 草地座位區",
+        "image": "images/album/beitou/lawn-v1.jpg"
+      },
+      {
+        "title": "北投店傘下座位",
+        "description": "Galaxy House 銀河會所 北投店 傘下長桌座位",
+        "image": "images/album/beitou/table-v1.jpg"
+      },
+      {
+        "title": "北投店高腳桌區",
+        "description": "Galaxy House 銀河會所 北投店 高腳桌座位",
+        "image": "images/album/beitou/sign-v1.jpg"
+      },
+      {
+        "title": "北投店夜景",
+        "description": "Galaxy House 銀河會所 北投店 戶外區夜景",
+        "image": "images/album/beitou/lights-v1.jpg"
+      }
+    ]
   }
 }
