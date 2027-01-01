@@ -98,7 +98,7 @@ export class BranchShopComponent implements OnInit, OnDestroy {
       this.meta.set(
         "北投店",
         "北投戶外咖啡 飲品 戶外空間 試營運",
-        "Galaxy House 銀河會所 北投店試營運中，位於台北市北投區承德路七段，提供戶外座位與咖啡、茶飲。營業時間為星期日 15:00~22:00。",
+        "Galaxy House 銀河會所 北投店試營運中，位於台北市北投區承德路七段，提供戶外座位與咖啡、茶飲。暫定營運時間為星期日 15:00~22:00。",
         "https://thegalaxyhouse.com/images/album/beitou/cover-v1.jpg"
       );
     }
