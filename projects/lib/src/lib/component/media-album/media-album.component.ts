@@ -29,7 +29,10 @@ export class MediaAlbumComponent {
   }
 
   onClosed(): void {
-    this.index = -1; // 移除影片元素，停止播放
+    // close 事件是非同步的：關閉後立刻點下一張時，視窗已重新打開，不可清掉內容
+    if (!this.viewer.nativeElement.open) {
+      this.index = -1; // 移除影片元素，停止播放
+    }
   }
 
   onBackdrop(event: MouseEvent): void {
