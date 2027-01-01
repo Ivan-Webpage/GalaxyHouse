@@ -48,7 +48,7 @@
                         <h1 class="text-yellow title">20坪獨立包廂</h1>
                     </div>
                     <div class="row">
-                        <p class="text-white">含伴唱設備(僅唱到晚上10點)、衛生間，不受外人打擾</p>
+                        <p class="text-white">含伴唱設備(麥克風提供至晚上10點)、衛生間，不受外人打擾</p>
                     </div>
                 </div>
                 <div class="col-12">
@@ -68,35 +68,18 @@
         <div class="col-5 cente p-5" style="position: relative;">
             <img libImageFilter [filterIntensity]="'40%'" src="images/Buffet/KTV空間2.jpg" alt="Galaxy House 銀河會所 中式餐點" class="imgshow">
             <div class="food-hero">
-                <h1 libAnimationInto>15,000元，歡唱方案</h1>
-                <h2 libAnimationInto class="text-yellow">15-20人舒適</h2>
+                <h1 libAnimationInto>15,000元起，B1 餐點包場</h1>
+                <h2 libAnimationInto class="text-yellow">10-25人，4小時</h2>
                 <ul>
                     <li class="text-white">全額抵消費</li>
                     <li class="text-white">7,000元以上能為您客製化桌菜</li>
                     <li class="text-white">獨立化妝室，不受打擾</li>
-                    <li class="text-yellow">附贈KTV歡唱設備(僅提供至晚上10點)</li>
+                    <li class="text-yellow">附贈KTV歡唱設備(麥克風提供至晚上10點，之後可小音量播放音樂)</li>
                     <li class="text-white">需提前20日預定</li>
                     <li class="text-white">加時+3000元/小時，可抵消費</li>
                 </ul>
                 <a class="highlineButton back-yellow-ten text-black" href="https://line.me/ti/p/@392kgxba">我要預訂</a>
             </div>
-        </div>
-        <div class="col-5 center p-5" style="position: relative;">
-            <img libImageFilter [filterIntensity]="'40%'" src="images/Buffet/餐桌2.jpg" alt="Galaxy House 銀河會所 西式餐點" class="imgshow">
-            <div class="food-hero">
-                <h1 libAnimationInto>12,000元，宴會方案</h1>
-                <h2 libAnimationInto class="text-yellow">14人內</h2>
-                <ul>
-                    <li class="text-white">全額抵消費</li>
-                    <li class="text-white">7,000元以上能為您客製化桌菜</li>
-                    <li class="text-white">獨立化妝室，不受打擾</li>
-                    <li class="text-white">需提前20日預定</li>
-                    <li class="text-white">加時+3000元/小時，可抵消費</li>
-                </ul>
-                <a class="highlineButton back-yellow-ten text-black" href="https://line.me/ti/p/@392kgxba">我要預訂</a>
-            </div>
-
-
         </div>
     </div>
 </div>
@@ -167,5 +150,17 @@
     </div>
 </div>
 
+<div class="container back-black-ten">
+    <div class="row" style="padding: 50px 20px 20px 20px; justify-content: center;">
+        <h1 class="text-yellow title">B1 包廂空間</h1>
+    </div>
+</div>
+<lib-media-album [items]="b1Items"></lib-media-album>
+
+<div class="container back-black-ten">
+    <div class="row" style="padding: 50px 20px 20px 20px; justify-content: center;">
+        <h1 class="text-yellow title">餐點照片</h1>
+    </div>
+</div>
 <lib-floating-block [imageData]="gallery" [backgroundColer]="'rgb(140, 79, 40)'"></lib-floating-block>
 }

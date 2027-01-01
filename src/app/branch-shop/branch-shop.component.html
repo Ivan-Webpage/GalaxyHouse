@@ -66,6 +66,23 @@
     </div>
 </div>
 
+@if (venuePlans.length) {
+<div class="container back-black-ten">
+    <div class="row title-box">
+        <h1 class="text-yellow title">場地租借</h1>
+    </div>
+    <div class="venue-list">
+        @for (plan of venuePlans; track plan.id) {
+        <a class="venue-card" [routerLink]="'/album/' + plan.id">
+            <img [src]="plan.cover" [alt]="'Galaxy House 銀河會所 松山店 ' + plan.title" loading="lazy">
+            <h3>{{ plan.title }}</h3>
+            <p class="text-white">{{ plan.note }}<br>看照片與影片</p>
+        </a>
+        }
+    </div>
+</div>
+}
+
 <div class="container back-black-ten">
     <div class="row title-box">
         <h1 class="text-yellow title">菜單</h1>

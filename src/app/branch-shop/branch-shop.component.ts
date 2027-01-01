@@ -19,6 +19,7 @@ import {
   DestroyService
 } from 'lib';
 import { takeUntil } from 'rxjs/operators';
+import { venuePlans } from '../album/albums';
 
 @Component({
   selector: 'app-branch-shop',
@@ -42,6 +43,7 @@ export class BranchShopComponent implements OnInit, OnDestroy {
 
   branchData: (Omit<BranchData, 'shop'> & { shop: Omit<BranchData['shop'], 'googleMapUrl'> & { googleMapUrl: string | SafeResourceUrl } }) | null = null;
   loading: boolean = true;
+  venuePlans: typeof venuePlans = []; // 只有松山店有場地租借相簿
   isBrowser: boolean;
   reservations: ReservationBlock[] = [];
   @ViewChild('reservationHost', { read: ViewContainerRef, static: false }) reservationHost?: ViewContainerRef;
@@ -72,6 +74,7 @@ export class BranchShopComponent implements OnInit, OnDestroy {
     const shopId = this.route.snapshot.paramMap.get('id') || "";
 
     if (shopId === "Songshan") {
+      this.venuePlans = venuePlans;
       this.meta.set(
         "松山店",
         "雪茄交流會 餐酒 桌菜 Buffet 商務會所",

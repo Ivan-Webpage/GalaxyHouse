@@ -1,22 +1,52 @@
-.head {
-    padding: 30px 20px;
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding: 40px 20px 60px;
+    background: #8C4F28; // 與相簿底色相同
+}
+
+.action {
+    box-sizing: border-box;
+    min-width: 180px;
+    padding: 12px 24px;
+    border: 1px solid #efd07f;
+    color: #efd07f;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color .2s, color .2s;
+
+    &.primary,
+    &:hover,
+    &:focus-visible {
+        background: #efd07f;
+        color: #1b1b1b;
+    }
+
+    &.primary:hover,
+    &.primary:focus-visible {
+        background: #fff;
+        border-color: #fff;
+    }
+}
+
+@media (max-width: 480px) {
+    .actions { gap: 12px; }
+    .action { flex: 1 1 0; min-width: 0; padding: 12px 8px; letter-spacing: 1px; }
+}
+
+.hint {
+    margin: 0;
+    padding: 24px 20px;
     text-align: center;
 }
 
-.cta {
-    display: inline-block;
-    margin: 0 10px;
-    padding: 10px 30px;
+.section-title {
+    margin: 0;
+    padding: 20px;
+    text-align: center;
     letter-spacing: 3px;
-    text-decoration: none;
-}
-
-.more {
-    display: inline-block;
-    padding: 10px;
-}
-
-// 避開固定在最上方的選單
-.head:first-child {
-    padding-top: 90px;
 }

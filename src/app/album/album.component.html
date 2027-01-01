@@ -1,11 +1,17 @@
 @if (album) {
-<div class="container back-black-ten head">
-    <h1 class="text-yellow title">{{ album.title }}</h1>
-    <p class="text-white">點照片可放大，點影片可播放</p>
-</div>
-<lib-media-album [items]="album.items"></lib-media-album>
-<div class="container back-black-ten head">
-    <a class="back-yellow-ten text-black cta" href="https://line.me/ti/p/@392kgxba">我要預訂</a>
-    <a class="text-yellow more" routerLink="/catering">外燴服務說明</a>
+<lib-triangle-slideshow [showIntroduce]="true" [showArrow]="false" [introduceTitle]="album.title"
+    [introduceContent]="album.tags" [logoSize]="50" [height]="'60vh'" [filterColer]="'rgba(27,27,27,0.5)'"
+    [ballColor]="'rgba(239, 208, 127)'" [geometryColor]="'rgba(255, 255, 255)'"
+    [slides]="album.hero"></lib-triangle-slideshow>
+<p class="back-black-ten text-white hint">{{ hasVideo ? '點照片可放大，點影片可播放' : '點照片可放大' }}</p>
+@for (section of album.sections; track $index) {
+@if (section.title) {
+<h2 class="back-black-ten text-yellow section-title">{{ section.title }}</h2>
+}
+<lib-media-album [items]="section.items"></lib-media-album>
+}
+<div class="actions">
+    <a class="action primary" href="https://line.me/ti/p/@392kgxba">我要預訂</a>
+    <a class="action" [routerLink]="album.more.link">{{ album.more.label }}</a>
 </div>
 }

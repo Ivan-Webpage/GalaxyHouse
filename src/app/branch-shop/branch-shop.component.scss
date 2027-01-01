@@ -182,3 +182,33 @@ h3{
         padding: 10px 10px 30px 10px;
     }
 }
+
+.venue-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding: 10px 20px 60px;
+}
+
+.venue-card{
+    width: calc(33.33% - 11px);
+    max-width: 380px;
+    border: 1px solid rgba(239, 208, 127, .5);
+    text-align: center;
+    text-decoration: none;
+
+    img{
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    h3{ margin: 14px 8px 6px; }
+    p{ margin: 0 8px 14px; }
+}
+
+@media (max-width: 768px) {
+    .venue-card { width: calc(50% - 8px); }
+}

@@ -11,7 +11,9 @@ import {
   MakeMetaService,
   LoadingComponent,
   ImageFilterDirective,
+  MediaAlbumComponent,
 } from 'lib';
+import { b1Items } from '../album/albums';
 
 @Component({
   selector: 'app-buffet',
@@ -22,6 +24,7 @@ import {
     AnimationIntoDirective,
     ImageFilterDirective,
     LoadingComponent,
+    MediaAlbumComponent,
   ],
   templateUrl: './buffet.component.html',
   styleUrl: './buffet.component.scss'
@@ -29,6 +32,7 @@ import {
 export class BuffetComponent {
   loading: boolean = true;
   isBrowser: boolean;
+  b1Items = b1Items;
 
   slides: Images[] = [
     { image: 'images/Buffet/西式Buffet.jpg', title: '西式Buffet', description: '嚴選多國料理精華，帶給您驚艷視覺與味蕾的百匯饗宴。' },

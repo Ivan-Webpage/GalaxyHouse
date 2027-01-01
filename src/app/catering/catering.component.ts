@@ -29,7 +29,7 @@ import { albums } from '../album/albums';
 export class CateringComponent {
 loading: boolean = true;
   isBrowser: boolean;
-  works = albums['catering'].items;
+  works = albums['catering'].sections[0].items;
 
   slides: Images[] = [
     { image: 'images/Buffet/西式Buffet.jpg', title: '西式Buffet', description: '嚴選多國料理精華，帶給您驚艷視覺與味蕾的百匯饗宴。' },
