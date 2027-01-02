@@ -153,6 +153,13 @@
       "endTime": "22:00",
       "label": "VIP包廂",
       "sourceEventId": "203"
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "20:00",
+      "endTime": "23:00",
+      "label": "音樂會",
+      "sourceEventId": "205"
     }
   ],
   "Tianmu": []
